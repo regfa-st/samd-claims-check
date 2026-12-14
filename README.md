@@ -25,6 +25,8 @@ Output is a draft for review by a qualified regulatory person. It is not regulat
 
 This skill is one of 13 in **RegFast SaMD Skills**, an AI regulatory toolkit for SaMD teams. The full pack adds MDR qualification and Rule 11 classification, intended purpose drafting, EU AI Act triage, IEC 62304 safety class, a SOUP list and traceability matrix built from your repository, change impact records, problem report triage, release checks, ISO 14971 hazard analysis, a cybersecurity threat model and AI tool validation, plus 7 Claude Code commands and 2 reviewer agents.
 
+[![RegFast SaMD Skills](assets/regfast-samd-skills.png)](https://regfast.gumroad.com/l/zeuzyq)
+
 Get the full pack: https://regfast.gumroad.com/l/zeuzyq
 
 Templates and QMS frameworks for SaMD teams: https://regfa.st
