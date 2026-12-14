@@ -1,0 +1,10 @@
+{
+  "name": "regfast-samd-claims-check",
+  "displayName": "RegFast SaMD Claims Check",
+  "version": "1.0.0",
+  "description": "Free agent skill that checks marketing and labelling text for medical device software against EU MDR risks and suggests safer wording.",
+  "author": { "name": "RegFast", "url": "https://regfa.st" },
+  "homepage": "https://regfa.st",
+  "license": "MIT",
+  "keywords": ["samd", "medical-device", "eu-mdr", "regulatory", "claims", "marketing", "skills"]
+}

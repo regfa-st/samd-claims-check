@@ -1,0 +1,11 @@
+{
+  "name": "regfast",
+  "owner": { "name": "RegFast", "url": "https://regfa.st" },
+  "plugins": [
+    {
+      "name": "regfast-samd-claims-check",
+      "source": "./",
+      "description": "Free SaMD claims check skill by RegFast"
+    }
+  ]
+}
